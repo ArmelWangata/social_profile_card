@@ -1,0 +1,94 @@
+html,
+body {
+  height: 100%;
+}
+
+body {
+  background-color: black;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.profil {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  margin: 20px;
+  border: 2px solid black;
+  border-radius: 14px;
+  width: 100%;
+  max-width: 460px;
+  background-color: hsl(0, 0%, 12%);
+  text-align: center;
+  font-size: 14px;
+}
+
+.profil-id {
+  padding: 10px;
+}
+
+h3 {
+  color: hsl(75, 94%, 57%);
+}
+img {
+  border-radius: 100%;
+  width: 90px;
+}
+
+.social-media {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+h2 {
+  font-size: clamp(1.2rem, 4vw, 1.5rem);
+}
+
+p {
+  font-size: clamp(0.9rem, 3.5vw, 1rem);
+}
+ol {
+  list-style: none;
+  width: 85%;
+  padding: 0;
+}
+ol li {
+  background-color: hsl(0, 0%, 20%);
+  padding: 20px 30px;
+  margin: 15px auto;
+  border-radius: 10px;
+  font-size: 18px;
+  width: 85%;
+  text-align: center;
+}
+
+ol li:hover {
+  cursor: pointer;
+  background-color: hsl(75, 94%, 57%);
+  color: black;
+}
+
+a {
+  text-decoration: none;
+  color: white;
+}
+
+@media (max-width: 768px) {
+  .profil {
+    width: 90%;
+    font-size: 16px;
+  }
+
+  ol li {
+    width: 70%;
+    font-size: 16px;
+  }
+
+  img {
+    width: 80px;
+  }
+}
